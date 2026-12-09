@@ -1,2 +1,1 @@
-# onlineresume
-Deniz Şengül's Online Resume
+# [Deniz Şengül's Online Resume](https://sengul-deniz.github.io/onlineresume/)
